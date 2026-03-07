@@ -3,7 +3,7 @@
 Thesis Research Draft
 
 **Date:** 2025-03-23
-**Author:** F. Dion, Ph.D.
+**Author:** Dion Fryson, Ph.D.
 **ORCID:** https://orcid.org/0009-0008-2558-4897
 **DOI:** 10.5281/zenodo.18398448
 **Subject:** Consciousness Studies
@@ -109,4 +109,4 @@ By understanding the architecture of the Primary Modality, the subject transitio
 ***
 
 **Formal Citation:**
-F. Dion, Ph.D. (2025). *The Prime Modality and Psychodynamic Dimensions*. TUOS Press. ORCID: https://orcid.org/0009-0008-2558-4897. DOI: [10.5281/zenodo.18398448](https://doi.org/10.5281/zenodo.18398448)
+Dion Fryson, Ph.D. (2025). *The Prime Modality and Psychodynamic Dimensions*. TUOS Press. ORCID: https://orcid.org/0009-0008-2558-4897. DOI: [10.5281/zenodo.18398448](https://doi.org/10.5281/zenodo.18398448)

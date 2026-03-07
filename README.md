@@ -3,7 +3,7 @@
 > Research Paper
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.18398448.svg)](https://doi.org/10.5281/zenodo.18398448) 
-[![Author](https://img.shields.io/badge/Author-F._Dion%2C_Ph.D.-blue)](https://www.fdion.phd/)
+[![Author](https://img.shields.io/badge/Author-Dion_Fryson%2C_PhD-blue)](https://www.fdion.phd/)
 
 ---
 
@@ -39,7 +39,7 @@ Find the full compilation with [Quantum Mindfulness: Explained (5 book series)](
 ## 📜 Citation
 If you use this work, please cite it as:
 
-> F. Dion, Ph.D. (2025). *The Prime Modality and Psychodynamic Dimensions*. TUOS Press. ORCID: https://orcid.org/0009-0008-2558-4897. DOI: [10.5281/zenodo.18398448](https://doi.org/10.5281/zenodo.18398448)
+> Dion Fryson, Ph.D. (2025). *The Prime Modality and Psychodynamic Dimensions*. TUOS Press. ORCID: https://orcid.org/0009-0008-2558-4897. DOI: [10.5281/zenodo.18398448](https://doi.org/10.5281/zenodo.18398448)
 
 ---
 
